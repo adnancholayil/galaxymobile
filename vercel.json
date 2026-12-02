@@ -1,3 +1,8 @@
 {
-  "cleanUrls": false
+  "rewrites": [
+    {
+      "source": "/googlef3513ea29a9b30ed.html",
+      "destination": "/googlef3513ea29a9b30ed"
+    }
+  ]
 }
