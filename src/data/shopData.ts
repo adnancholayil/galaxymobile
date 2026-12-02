@@ -5,7 +5,8 @@ export function withBasePath(path: string): string {
 }
 
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://galaxymobilesperumanallur.in";
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  "https://galaxymobileperumanallur.vercel.app";
 
 export const SHOP_INFO = {
   name: "Galaxy Mobile",
